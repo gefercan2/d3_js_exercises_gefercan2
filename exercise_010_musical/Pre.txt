@@ -1,0 +1,15 @@
+
+AI Overview
+
+The duration of 1,000 bars of classical music typically ranges from 20 to 67 minutes, depending entirely on the tempo (BPM) and time signature.
+
+Common Classical Tempos & Durations
+
+Because classical music uses expressive Italian tempo markings rather than a fixed beat, total runtime varies widely across movements:
+
+Tempo Marking	Approximate Speed	4/4 Time Signature	3/4 Time Signature
+Adagio (Slow)	60 BPM	66 min 40 sec	50 min 0 sec
+Andante (Walking pace)	90 BPM	44 min 27 sec	33 min 20 sec
+Allegro (Fast)	120 BPM	33 min 20 sec	25 min 0 sec
+Presto (Very fast)	160 BPM	25 min 0 sec	18 min 45 sec
+
